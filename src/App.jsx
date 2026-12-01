@@ -35,7 +35,7 @@ const WEDDING_CONFIG = {
     calendarEnd: '20261210T233000',
   },
   venue: {
-    name: 'Andril Mini Banquet Hall',
+    name: 'V.S Chellam Century Hall(Andril Mini Banquet Hall)',
     cityCountry: 'Madurai, India',
     address: 'Address',
     description1:
